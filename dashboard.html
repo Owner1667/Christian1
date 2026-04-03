@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - DM Site</title>
+
+   <link rel="stylesheet" href="StyleDash.CSS">
+</head>
+
+<body>
+
+<header>
+    <h1>DM Site</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="logout">
+    <a href="index.html">
+        <button>Log Out</button>
+    </a>
+</div>
+
+<section id="home" class="hero">
+    <h2>Welcome to Dashboard</h2>
+    <p>Search for available services below:</p>
+
+    <input id="search" type="text" placeholder="Find Services">
+    <button onclick="searchFunction()">Search</button>
+</section>
+
+<script>
+function searchFunction() {
+    let input = document.getElementById("search").value;
+    alert("You searched for: " + input);
+}
+</script>
+
+</body>
+</html>
